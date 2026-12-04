@@ -21,6 +21,7 @@ Window: 2026-12-01 → 2026-12-04 (72 hours, Friday run)
 1. **FIDO Alliance launches work on Phone Number Possession Verification (PNPV) to replace SMS OTPs with carrier-backed cryptographic attestations and zero-knowledge proofs.** Account:. Angle: "The industry's answer to SMS OTP isn't 'another code'. It's a cryptographic statement from the carrier, scoped per service. The phone number stops being a secret and becomes an attribute."
 2. **The EU's roadworthiness deal makes mobile vehicle registration certificates the default, issued through the EUDI Wallet.** Account: company /. Angle: "The first EU sectoral law to make the wallet the *default* channel isn't about banking. It's about your car. Relying parties should watch which credentials land in the wallet first."
 3. **Mercari uses the My Number Card on the phone, via the Digital Credentials API, to protect passkey recovery for 15M+ passkey users.** Account:. Angle: "Passkeys fixed login. Recovery is the new weak point. Mercari's answer is a government credential presented from the same phone."
+4. **EU Parliament ECON endorsed PSD3/PSR second-reading positions Dec 1 (PSR 45:2, PSD3 43:2) — the Dec 14 plenary is the last gate before OJEU publication and the 21-month VoP clock.** Account:. Angle: "ECON's near-unanimous vote tells you what Dec 14 will almost certainly say. The moment this hits the OJ, every bank has a 21-month clock on VoP for all credit transfers — not just instant."
 
 ---
 
@@ -28,13 +29,24 @@ Window: 2026-12-01 → 2026-12-04 (72 hours, Friday run)
 
 ### Pillar 1: Banking & Payments
 
-(no new material. No new EBA, ECB, FCA or PSR action found dated 2026-12-03/04. PSD3/PSR ECON vote and the 2026-12-14 indicative plenary are already on the watch list.)
+- **EU Parliament's ECON committee endorsed PSD3 and PSR second-reading positions on December 1 by near-unanimous margins (PSR 45:2, PSD3 43:2 with 2 abstentions) — the Dec 14 plenary is now the last gate before OJEU publication** — The committee approved without amendments following legal-linguistic revision; at second reading, the full Parliament can only reject or amend with an absolute majority, so the near-unanimous ECON result makes passage near-certain. Once Parliament approves, both texts are signed and published in the OJEU. The PSR applies 21 months after entry into force; PSD3's 18-month transposition clock starts on the same day. For an identity vendor, the event that actually starts the clock — the OJEU date — is now one parliamentary ballot away. Prior deltas tracked Dec 14 as "indicative"; the Dec 1 ECON vote is now confirmed and missed by the earlier Dec 4 run.
+  - Source: https://thepaypers.com/regulations/news/eu-parliament-committee-backs-psd3-and-psr-ahead-of-plenary-vote
+  - Source: https://www.regulationtomorrow.com/2026/11/econ-draft-recommendations-for-second-reading-on-proposed-psd3-and-psr/
+  - Source: https://www.fintechweekly.com/magazine/articles/psd3-psr-final-vote-fraud-liability-timeline-2026
+  - Date: 2026-12-01 (ECON vote)
+  - Drafting caution: Verify the Dec 14 plenary on europarl.europa.eu Legislative Observatory (procedures 2023/0209(COD) for PSD3, 2023/0210(COD) for PSR) the week of Dec 14 before citing a confirmed date. Fraud-liability rules under PSR Article 83 apply only 21 months after entry into force — do not write "fraud rules apply in 2026."
 
 ### Pillar 2: Identity orchestration
 
 (no new material counted. See provenance note on LexisNexis KYA for healthcare.)
 
 ### Pillar 3: EUDI / eIDAS2
+
+- **Sweden opens SverigeID state e-ID applications on December 1 — the first EU government-issued e-ID at the highest LoA, initially connected to only a handful of agencies** — The Act on Government Electronic Identification entered into force December 1, 2026, allowing citizens and registered residents (from age nine) to apply for SverigeID via their national ID card. At launch, SverigeID is accepted by a small number of government agencies; most agencies, banks and private services are expected to connect through spring 2027. BankID coexists and is unaffected. The key distinction: SverigeID meets the EU's highest Level of Assurance, which BankID does not. SverigeID is also the PID source from which a Swedish citizen's EUDI Wallet PID will be issued.
+  - Source: https://idtechwire.com/swedens-state-e-id-opens-for-applications-with-few-services-connected/
+  - Source: https://polisen.se/tjanster-tillstand/pass-och-nationellt-id-kort/statlig-e-legitimation-sverigeid/ (primary, Swedish)
+  - Date: 2026-12-01 (applications open)
+  - Drafting caution: No post-launch usage report or confirmed relying-party list has been indexed. Check polisen.se for the current list. Do not describe SverigeID as an EUDI Wallet — it is the PID source for one.
 
 - **EU roadworthiness deal: mobile vehicle registration certificates and electronic roadworthiness certificates become the default, issued through the EUDI Wallet** — Council and Parliament negotiators reached a provisional agreement late on 2026-12-02, announced by Irish transport minister Seán Canney for the Council presidency. Member states must also keep vehicle data in electronic registers, and authorities must check the issuing country's stolen-vehicle records before re-registration. This is sectoral EU law that names the wallet as the default issuance channel for an official document, a signal of which credentials will populate wallets after the 2026-12-24 deadline.
   - Source: https://idtechwire.com/eu-deal-makes-mobile-vehicle-registration-certificates-the-default-issued-through-the-digital-identity-wallet/
@@ -136,6 +148,6 @@ Window: 2026-12-01 → 2026-12-04 (72 hours, Friday run)
 
 ## Summary
 
-- **Findings by pillar:** Banking 0 | Orchestration 0 | EUDI 2 | KYC/AML 1 | Onboarding 1 | IDV 1 | Fraud 0 | Mobile trust 0 | Passwordless 1 | ZKP 1 | Age assurance 1 | **Total: 8 across 7 pillars**
-- **Override-worthy:** FIDO PNPV (SMS OTP replacement); EU roadworthiness deal makes the EUDI Wallet the default for vehicle registration; Mercari DC API recovery
+- **Findings by pillar:** Banking 1 | Orchestration 0 | EUDI 3 | KYC/AML 1 | Onboarding 1 | IDV 1 | Fraud 0 | Mobile trust 0 | Passwordless 1 | ZKP 1 | Age assurance 1 | **Total: 10 across 8 pillars**
+- **Override-worthy:** FIDO PNPV (SMS OTP replacement); EU roadworthiness deal makes the EUDI Wallet the default for vehicle registration; Mercari DC API recovery; ECON PSD3/PSR Dec 1 endorsement (Dec 14 plenary is the final gate)
 - **Delta path:** `research/2026-12-04-cycle-delta.md`
