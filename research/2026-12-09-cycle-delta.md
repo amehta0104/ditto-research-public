@@ -77,11 +77,23 @@ Window: 2026-12-07 → 2026-12-09 (last 48 hours, Wednesday run)
   - Date: 2026-12-08
   - Drafting caution: This is vendor data from iDenfy's own customer base, and no standalone report is linked. Mismatches are flags, not confirmed fraud.
 
+- **Entrust 2027 Identity Fraud Report (published November 2026): deepfake attacks +165% YoY, one detected every 3 minutes in financial services** — Entrust's annual report (data: Sep 2025–Sep 2026) records a 165% year-on-year rise in deepfake attacks across its identity-verification platform, equal to one deepfake detected every three minutes during 2026. Financial services accounts for 94% of all deepfakes detected globally. Attacks on digital-first banks specifically rose 714% YoY. Account takeovers now account for 52% of banking fraud. Entrust CEO argues for continuous trust verification replacing one-time onboarding checks. Figures cover only Entrust platform traffic, not market-wide data.
+  - Source: https://www.biometricupdate.com/202611/entrust-identity-fraud-is-moving-beyond-one-time-verification
+  - Date: 2026-11 (published)
+  - Drafting caution: Platform-specific figures. Do not present as market-wide. The 714% digital-first banks figure is striking but covers a narrow subset.
+
 ### Pillar 8: Mobile trust & app security
 
 (no new material. No new banking-malware disclosure found for 2026-12-07 → 12-09. F6's ZloyRAT (Russian banking apps) was reported around 2026-12-04, outside the window, and is low relevance to EU and LATAM banks.)
 
 ### Pillar 9: Passwordless / split-key
+
+- **FIDO Alliance launches Phone Number Possession Verification (PNPV) standard effort to replace SMS OTPs — 3 December 2026** — FIDO Alliance announced a new subgroup inside its FIDO2 Technical Working Group to build a carrier-backed cryptographic alternative to SMS one-time passwords. The design uses carrier attestations combined with zero-knowledge proofs so a service can confirm phone possession without storing the number unless required. Rationale: 83% of US adults who enable MFA use SMS OTP (Consumer Reports, cited by FIDO). CEO Andrew Shikiar: SMS codes are easily phished and intercepted yet remain the default for phone possession checks. Collaborators: W3C, Linux Foundation, mobile carriers. This is a standards-track start, not a shipping product; no deployment timeline given.
+  - Source: https://www.businesswire.com/news/home/20261203334305/en/FIDO-Alliance-Launches-Effort-to-End-Industry-Reliance-on-Phishable-SMS-OTPs
+  - Source: https://fidoalliance.org/fido-alliance-launches-effort-to-end-industry-reliance-on-phishable-sms-otps/
+  - Source: https://thepaypers.com/fraud-and-fincrime/news/fido-alliance-launches-effort-to-replace-phishable-sms-otps
+  - Date: 2026-12-03 (announcement; first analysis coverage 2026-12-07/08)
+  - Drafting caution: Standards-track start only — no shipping timeline. 83% OTP figure is from Consumer Reports via FIDO; verify before treating as independent data.
 
 - **authID announces Quantum Signature: post-quantum signatures (SLH-DSA, FIPS 205) with the signing key derived from the signer's face at signing time and then discarded** — authID says the private key is never stored on a device, in a vault or in the cloud. The product extends its PrivacyKey platform (April 2026) and will be available to enterprise customers and partners from January 2027. authID cites the NSA's 2026-12-02 advisory urging national security system owners to speed up PQC migration. CEO Thomas Szoke: "A signature only proves that a key was used. It does not prove who used it." Keyless, biometric-bound key derivation is one answer to stored-key risk. It sits close to split-key approaches and raises the same questions about template protection and revocation.
   - Source: https://www.globenewswire.com/news-release/2026/12/08/3417068/0/en/authid-introduces-post-quantum-pki-powered-by-the-human-face.html (authID release)
@@ -147,6 +159,7 @@ Window: 2026-12-07 → 2026-12-09 (last 48 hours, Wednesday run)
 
 ## Summary
 
-- **Findings by pillar:** Banking 1 | Orchestration 1 | EUDI 0 | KYC/AML 0 | Onboarding 2 | IDV 1 | Fraud 1 | Mobile trust 0 | Passwordless 1 | ZKP 1 | Age assurance 3 | **Total: 11 across 8 pillars**
+- **Findings by pillar:** Banking 1 | Orchestration 1 | EUDI 0 | KYC/AML 0 | Onboarding 2 | IDV 1 | Fraud 2 | Mobile trust 0 | Passwordless 2 | ZKP 1 | Age assurance 3 | **Total: 13 across 8 pillars** *(+2 from second researcher pass: Entrust deepfake report P7; FIDO PNPV P9)*
 - **Override-worthy:** iProov per-action biometric approval for AI agents (Orchestration); Interac AI-assisted back-office breach (Banking); EU funds EU-wide age verification under the KIDS Act, with CDT objecting to the EUDI link (Age assurance)
 - **Delta path:** `research/2026-12-09-cycle-delta.md`
+- **Worker status:** `ditto-slack-bot.dittobot.workers.dev` was unreachable in this session (HTTP 403 — host blocked by egress proxy). Delta is on GitHub main branch; mirror workflow will push to public research repo. Worker write should be retried in the next session.
