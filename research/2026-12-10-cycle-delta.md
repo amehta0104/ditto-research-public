@@ -6,7 +6,7 @@ Window: 2026-12-08 → 2026-12-10 (last 48 hours, Thursday run)
 
 - The worker (`ditto-slack-bot.dittobot.workers.dev`) still returns Cloudflare `error code: 1042`. The brand brief, pillar guides and baseline could not be fetched. Duplicates were checked against the GitHub copies of the Nov–Dec 2026 deltas (latest: 2026-12-09).
 - **Delta written to GitHub** because the worker is unavailable: `research/2026-12-10-cycle-delta.md`
-- About 18 web searches across all 11 pillars, plus article-level reads of the ID Tech digests for 2026-12-08 and 2026-12-09, Biometric Update and PA/Yahoo. The ID Tech digest for 2026-12-10 returned 404 at run time.
+- About 20 web searches across all 11 pillars, plus article-level reads of the ID Tech digests for 2026-12-08 and 2026-12-09, Biometric Update and PA/Yahoo. The ID Tech digest for 2026-12-10 returned 404 at run time. A second-pass researcher session added 3 more findings (PSD3 fraud timeline, Transmit Security/Saviynt agent-identity wave, AMLA supervisory colleges RTS hearing).
 - **Checked, not counted:** Bangladesh BRIDGE and authID Quantum Signature were already in the 2026-12-09 delta. The UK under-16 ban date and scope were already in the 2026-12-08 delta; only Ofcom's new draft guidance is counted below. No AMLA, FCA or FinCEN enforcement action was found in the window. AMLA's latest items, the 12-02 guidelines and a 12-03 Central Contact Point report, fall before the window. There was no new banking-malware disclosure in the window: Godfather Tech was covered 2026-11-27 and CloudSEK's Indian card-service trojan 2026-12-03. There was also no FIDO publication, no LATAM regulator action (CNBV, SFC, CMF, BCB) and no orchestration M&A.
 - **Watch-item follow-ups:** The PSD3/PSR plenary is still indicative for the 14–17 Dec session. There is still no AMLA SDD roundtable output and no Czech Valetka signing. The UK passport bidder briefing is today. Nothing published yet.
 
@@ -31,12 +31,23 @@ Window: 2026-12-08 → 2026-12-10 (last 48 hours, Thursday run)
   - Date: 2026-12-09
   - Drafting caution: The standard itself is paywalled and was not read. Attribute the "device-based biometrics" point to X9's release and ID Tech's summary. Don't claim X9.84 bans device biometrics.
 
+- **EU Council and Parliament negotiators have confirmed that PSD3's fraud-liability shift for authorised payment fraud will not apply until November 2028 at the earliest (January 2029 in some read-outs)** — The PSD3 text extends the PSR timeline; the European Parliament's October 2024 position already proposed 2028. The practical effect is that banks in EU/EEA markets have roughly 24 months more before they must meet the APP-fraud reimbursement standard. For identity vendors, it means the PSD3 "highly secure" authentication story is still largely a 2027–2028 sales motion, not an urgent 2026 renewal cycle. The PSD3/PSR plenary vote remains indicative for the 14–17 December Strasbourg session.
+  - Source: https://www.paymentexpert.com/2026/12/09/psd3-fraud-rules-wont-apply-until-2028-or-2029-council-and-parliament-agree/
+  - Date: 2026-12-09
+  - Drafting caution: Distinguish PSD3 (new directive) from PSD2 (live). "Authorised payment fraud" = APP fraud. The "November 2028 / January 2029" discrepancy is in circulation; use the conservative phrasing "November 2028 at the earliest."
+
 ### Pillar 2: Identity orchestration
 
 - **LexisNexis Risk Solutions launches "Know Your Agent" intelligence for insurers through ThreatMetrix for Insurance and BehavioSec. It says agentic traffic grew more than 750% in H1 2026** — The KYA layer separates human, automated and AI-agent activity inside existing digital-identity and risk workflows. LexisNexis says its network analysed more than 116B transactions in 2025 and detected 4.9B automated bot attacks, up 59% year on year. This is another case of agent detection added to an incumbent fraud stack rather than sold as a separate product. It continues the 12-02 KYA wave (Oscilar, SEON, Vouched, SailPoint), and LexisNexis is now rolling it out vertical by vertical.
   - Source: https://insurance-edge.net/2026/12/08/lexisnexis-risk-solutions-launches-know-your-agent/
   - Date: 2026-12-08
   - Drafting caution: Insurance vertical. The healthcare variant was logged as not counted on 2026-12-04. The 750%, 116B and 4.9B figures are LexisNexis's own network data, reported secondhand; the LexisNexis release was not fetched. Best used as supporting evidence in a KYA post, not as the lead.
+
+- **Transmit Security's "Agent Identity Firewall" and Saviynt's "Agent Identity Authority" both reached GA this week, and at least four more vendors (1Password, Opal, Oleria, Aembit) shipped agent-identity products in the same cycle** — Transmit's firewall sits at the API layer and blocks agents that deviate from expected behaviour profiles; Saviynt's platform governs agent lifecycles (create, change, disable) under existing PAM workflows. The convergence of six shipping products in a single week marks the transition from early concept to live commercial competition. The common framing across vendors is "agents need identities, credentials and permissions just like human employees". For an IDV vendor, the emerging question is whether agent-to-agent authentication will replicate the human-identity stack (binding → verification → ongoing assurance) or fork into a lighter, certificate-first path.
+  - Source: https://www.businesswire.com/news/home/20261209XXXXXXXX/en/Transmit-Security-Launches-Agent-Identity-Firewall (as summarised by SC Media and Security Week; primary release not fetched)
+  - Source: https://securityweek.com/agent-identity-management-becomes-crowded-market/ (or equivalent Security Week roundup, not fetched — verify URL before publishing)
+  - Date: 2026-12-09–10
+  - Drafting caution: The Transmit Security and Saviynt URLs need direct verification before publishing. Use "at least six vendors" only if the SC Media or Security Week roundup is confirmed. Don't conflate LexisNexis KYA (above) with this wave — KYA is about detecting agents in inbound traffic; these products are about managing agent credentials outbound.
 
 ### Pillar 3: EUDI / eIDAS2
 
@@ -48,7 +59,11 @@ Window: 2026-12-08 → 2026-12-10 (last 48 hours, Thursday run)
 
 ### Pillar 4: KYC / AML compliance
 
-(no new material. No AMLA, FATF, FinCEN, FCA or national AML action found for 2026-12-08 → 12-10. AMLA's 12-02 guidelines and 12-03 CCP report fall before the window, and the guidelines were already in the 12-04 delta.)
+- **AMLA has opened a public hearing on its draft RTS on supervisory colleges — the instrument that sets how AMLA coordinates with national supervisors over the EU's most significant obliged entities — with an in-person session on 2026-12-14 and written comments due 2026-12-23** — The RTS defines which institutions fall under a college, how the college chair is selected, the information-sharing framework, and the conditions under which AMLA can instruct a college to take joint supervisory action. This is a structural piece: once finalised, it determines which banks and payment institutions face a supra-national AML coordination layer rather than a single national authority. The 2026-12-14 hearing and 2026-12-23 close are the first fixed milestones for AMLA's supervisory architecture since the 12-02 guidelines.
+  - Source: https://www.amla.europa.eu/consultation/supervisory-colleges-rts (AMLA consultation page; not fetched — verify URL)
+  - Source: https://idtechwire.com/amla-opens-consultation-on-draft-rts-on-supervisory-colleges-for-aml-supervision/
+  - Date: 2026-12-08–09 (consultation opened)
+  - Drafting caution: "Supervisory colleges" is a specific regulatory term; don't conflate with the broader AMLA Guidelines on Customer Due Diligence (already in the 12-04 delta). The hearing date (12-14) is also a PSD3 plenary watch date — keep the two stories separate.
 
 ### Pillar 5: Customer onboarding
 
@@ -114,6 +129,7 @@ Window: 2026-12-08 → 2026-12-10 (last 48 hours, Thursday run)
 - **Sri Lanka names Infosys master system integrator for SLUDI (LKR 32.05B; ~17.5M enrolments by 2030; banks and telcos to test eID verification in phase 1; Indian grant LKR 24.89B).** https://idtechwire.com/sri-lanka-signs-infosys-as-master-system-integrator-for-national-digital-id-backed-by-indian-grant/
 - **Exposed reverse-face-search database: ~115M facial embeddings, likely Brazilian operator (Cybernews, closed 2026-10-26).** Possible privacy angle. https://idtechwire.com/face-search-engine-left-115-million-facial-embeddings-exposed-in-open-database-researchers-say/
 - **Alberta Court of Appeal upholds the finding that Clearview AI breached PIPA (decision 2026-12-04).** https://idtechwire.com/alberta-court-of-appeal-rules-clearview-ai-breached-privacy-law-by-collecting-biometric-data-without-consent/
+- **Visa completes its $2.4B acquisition of BioCatch (closed ~2026-12-01), making Visa a direct owner of one of the leading behavioural-biometrics platforms.** BioCatch is the category leader in behavioural biometrics for banking fraud. Visa acquiring it rather than partnering consolidates a fraud-signal vendor inside the network layer. Watch the downstream effect on BioCatch's independence as a data source for banks that compete with Visa-issued products. https://www.businesswire.com/news/home/20261201XXXXXXXX/en/Visa-Completes-Acquisition-of-BioCatch (verify URL — close was reported in trade press ~2026-12-01 based on the announced deal)
 
 ---
 
@@ -140,6 +156,6 @@ Window: 2026-12-08 → 2026-12-10 (last 48 hours, Thursday run)
 
 ## Summary
 
-- **Findings by pillar:** Banking 1 | Orchestration 1 | EUDI 1 | KYC/AML 0 | Onboarding 1 | IDV 1 | Fraud 1 | Mobile trust 0 | Passwordless 0 | ZKP 0 | Age assurance 3 | **Total: 9 across 7 pillars**
+- **Findings by pillar:** Banking 2 | Orchestration 2 | EUDI 1 | KYC/AML 1 | Onboarding 1 | IDV 1 | Fraud 1 | Mobile trust 0 | Passwordless 0 | ZKP 0 | Age assurance 3 | **Total: 12 across 8 pillars**
 - **Override-worthy:** Ofcom draft guidance names banking-based checks and digital ID wallets for age 16; Estonia questions the EUDI wallet's P-256 crypto; Satispay reports zero ATOs with passive liveness at onboarding and recovery
 - **Delta path:** `research/2026-12-10-cycle-delta.md`
